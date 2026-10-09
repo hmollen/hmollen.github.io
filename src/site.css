@@ -7,6 +7,7 @@
   --ink: #000;
   --paper: #fff;
   --hover: rgba(0, 0, 0, 0.6);
+  --muted: #6b6b6b;      /* labels, dates: 5.3:1 on white */
   --font: "neue-haas-grotesk-text", "Neue Haas Grotesk Text Pro", "Helvetica Neue", Helvetica, Arial, sans-serif;
   /* one design px, scaled with the viewport and capped */
   --u: clamp(0.75px, calc(100vw / 1024), 1.4px);
@@ -61,7 +62,7 @@ a:hover { color: var(--hover); }
 }
 .site-nav { display: flex; gap: calc(22 * var(--u)); }
 .site-nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
-.rule-wrap { margin-top: calc(83 * var(--u)); }
+.rule-wrap { margin-top: calc(40 * var(--u)); }
 .rule { height: 1px; background: var(--ink); }
 
 /* ---- shared two-column grid -------------------------------------------- */
@@ -81,7 +82,7 @@ main { display: block; }
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   column-gap: 0;
-  row-gap: calc(129 * var(--u));
+  row-gap: calc(72 * var(--u));
 }
 .work-title { display: block; margin-bottom: calc(27 * var(--u)); }
 .work-item img { aspect-ratio: 322 / 220; object-fit: cover; }
@@ -102,7 +103,7 @@ main { display: block; }
 .team dt { grid-column: 1; padding-right: calc(16 * var(--u)); }
 .team dd { grid-column: 2; }
 .pager { margin-top: calc(130 * var(--u)); }
-.pager-dir { display: block; color: var(--hover); }
+.pager-dir { display: block; }
 
 /* ---- info page --------------------------------------------------------- */
 .info-page { padding-top: calc(28 * var(--u)); }
@@ -115,6 +116,16 @@ main { display: block; }
 /* ---- 404 --------------------------------------------------------------- */
 .notfound { padding-top: calc(28 * var(--u)); min-height: 50vh; }
 .notfound .title { margin-bottom: 1em; }
+
+/* ---- hierarchy ------------------------------------------------------- */
+/* 1. Titles use the Readymag "H1" style (26/30) */
+.title { font-size: calc(26 * var(--t)); line-height: calc(30 * var(--t)); letter-spacing: -0.02em; }
+.intro .years { margin-top: calc(6 * var(--t)); }
+/* 2. Labels and dates in grey, values stay black */
+.label, .years, .pager-dir, .info-page .past dd { color: var(--muted); }
+/* 3. More air in running paragraphs */
+.col-main p, .row-text p { line-height: 1.5; }
+.col-main p + p, .row-text p + p { margin-top: 0.9em; }
 
 /* ---- footer ------------------------------------------------------------ */
 .site-footer {
@@ -135,8 +146,9 @@ main { display: block; }
     --margin: calc(20 * var(--u));
   }
   body { font-size: 13px; line-height: 18px; letter-spacing: -0.008em; }
+  .title { font-size: 21px; line-height: 25px; }
   .site-header { padding-top: calc(20 * var(--u)); }
-  .rule-wrap { margin-top: calc(52 * var(--u)); }
+  .rule-wrap { margin-top: calc(30 * var(--u)); }
 
   .grid { display: block; }
   .grid > .col-main { max-width: none; }
@@ -169,7 +181,7 @@ main { display: block; }
   .info-page { padding-top: calc(28 * var(--u)); }
   .info-section + .info-section { margin-top: calc(56 * var(--u)); }
   .info-page .past { grid-template-columns: 1fr; row-gap: 0; }
-  .info-page .past dd { margin-bottom: 10px; color: var(--hover); }
+  .info-page .past dd { margin-bottom: 10px; }
   .cv-note { margin-top: calc(24 * var(--u)); }
 
   .site-footer { margin-top: calc(100 * var(--u)); font-size: 12px; line-height: 18px; }
