@@ -62,6 +62,8 @@ a:hover { color: var(--hover); }
   align-items: baseline;
   padding-top: calc(30 * var(--u));
 }
+/* name uses the "Desktop Logo" size from the Readymag file (21px); nav stays at body size */
+.site-name { font-size: calc(21 * var(--t)); line-height: calc(26 * var(--t)); letter-spacing: -0.02em; }
 .site-nav { display: flex; gap: calc(22 * var(--u)); }
 .site-nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
 .rule-wrap { margin-top: calc(40 * var(--u)); }
@@ -149,6 +151,7 @@ main { display: block; }
   }
   body { font-size: 13px; line-height: 18px; letter-spacing: -0.008em; }
   .title { font-size: 28px; line-height: 32px; }
+  .site-name { font-size: 17px; line-height: 22px; }
   .site-header { padding-top: calc(20 * var(--u)); }
   .rule-wrap { margin-top: calc(30 * var(--u)); }
 
