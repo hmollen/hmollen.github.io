@@ -118,9 +118,9 @@ main { display: block; }
 .notfound .title { margin-bottom: 1em; }
 
 /* ---- hierarchy ------------------------------------------------------- */
-/* 1. Titles use the Readymag "H1" style (26/30) */
-.title { font-size: calc(26 * var(--t)); line-height: calc(30 * var(--t)); letter-spacing: -0.02em; }
-.intro .years { margin-top: calc(6 * var(--t)); }
+/* 1. Titles: a clear step up from the 14px body (38/42 desktop, 28/32 phone) */
+.title { font-size: calc(38 * var(--t)); line-height: calc(42 * var(--t)); letter-spacing: -0.025em; }
+.intro .years { margin-top: calc(8 * var(--t)); }
 /* 2. Labels and dates in grey, values stay black */
 .label, .years, .pager-dir, .info-page .past dd { color: var(--muted); }
 /* 3. More air in running paragraphs */
@@ -146,7 +146,7 @@ main { display: block; }
     --margin: calc(20 * var(--u));
   }
   body { font-size: 13px; line-height: 18px; letter-spacing: -0.008em; }
-  .title { font-size: 21px; line-height: 25px; }
+  .title { font-size: 28px; line-height: 32px; }
   .site-header { padding-top: calc(20 * var(--u)); }
   .rule-wrap { margin-top: calc(30 * var(--u)); }
 
