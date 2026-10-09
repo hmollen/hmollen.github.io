@@ -1,0 +1,379 @@
+{
+  "slug": "siia",
+  "title": "Siia Cosmetics",
+  "nav_title": "Siia",
+  "years": "2020–2021",
+  "overview": [
+    "Siia Cosmetics is an American beauty company, founded in 2019 by a small team of entrepreneurs and beauty experts with a mission to bring the highest amount of quality luxury cosmetics to the greatest number of people, because we believe in this fundamental truth: everyone deserves beauty."
+  ],
+  "services": [
+    "Logo Mark",
+    "Brand Identity",
+    "Web Design",
+    "Email Design",
+    "E-Comm Photography",
+    "Editorial Photography"
+  ],
+  "role": "Junior Designer",
+  "agency": "Partners & Spade",
+  "team": [
+    [
+      "Creative Directors",
+      "Andy Spade & Erik Heywood"
+    ],
+    [
+      "Managing Director",
+      "Nicole Solano"
+    ],
+    [
+      "Art Director",
+      "Parker Argote"
+    ],
+    [
+      "Lead Designer",
+      "Lauren Espeseth"
+    ],
+    [
+      "Junior Designer",
+      "Harlee Mollenkopf"
+    ]
+  ],
+  "sections": [],
+  "hero": {
+    "src": "images/siia/01-4a6f0b69.jpg",
+    "crop": [
+      0,
+      1,
+      3000,
+      1687
+    ],
+    "alt": "Siia Cosmetics — project image 1"
+  },
+  "rows": [
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/23-a28eb26e.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Siia Cosmetics — project image 2"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/44-5a79b691.jpg",
+          "crop": [
+            0,
+            1,
+            6000,
+            3373
+          ],
+          "alt": "Siia Cosmetics — project image 3"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/45-ceee1069.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Siia Cosmetics — project image 4"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/46-62507a34.jpg",
+          "crop": [
+            0,
+            94,
+            3000,
+            1687
+          ],
+          "alt": "Siia Cosmetics — project image 5"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/47-796bfc35.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Siia Cosmetics — project image 6"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/48-a3e52785.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Siia Cosmetics — project image 7"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/49-a4425b54.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Siia Cosmetics — project image 8"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/50-5b4513b8.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Siia Cosmetics — project image 9"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/51-1939ad4b.jpg",
+          "crop": [
+            0,
+            1,
+            4000,
+            2249
+          ],
+          "alt": "Siia Cosmetics — project image 10"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/52-aca8d534.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Siia Cosmetics — project image 11"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/53-780dff5f.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Siia Cosmetics — project image 12"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/54-67d565cf.jpg",
+          "crop": [
+            0,
+            0,
+            3000,
+            1687
+          ],
+          "alt": "Siia Cosmetics — project image 13"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/55-08bbf8a4.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Siia Cosmetics — project image 14"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/56-e6e2425d.jpg",
+          "crop": [
+            0,
+            0,
+            3000,
+            1687
+          ],
+          "alt": "Siia Cosmetics — project image 15"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/57-2baff398.jpg",
+          "crop": [
+            0,
+            0,
+            3000,
+            1687
+          ],
+          "alt": "Siia Cosmetics — project image 16"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/58-79f2d39e.jpg",
+          "crop": [
+            0,
+            157,
+            3000,
+            1687
+          ],
+          "alt": "Siia Cosmetics — project image 17"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/59-d82828fa.jpg",
+          "crop": [
+            0,
+            0,
+            3000,
+            1687
+          ],
+          "alt": "Siia Cosmetics — project image 18"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/60-3872686a.jpg",
+          "crop": [
+            0,
+            157,
+            3000,
+            1687
+          ],
+          "alt": "Siia Cosmetics — project image 19"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/61-f96a73a5.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Siia Cosmetics — project image 20"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/62-5b59b7d5.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Siia Cosmetics — project image 21"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/siia/63-a1e63e28.jpg",
+          "crop": [
+            0,
+            157,
+            3000,
+            1687
+          ],
+          "alt": "Siia Cosmetics — project image 22"
+        }
+      ]
+    }
+  ],
+  "thumbnail": {
+    "src": "images/work/24-28f8c5ce.jpg",
+    "crop": [
+      0,
+      0,
+      2546,
+      1756
+    ],
+    "alt": "Siia Cosmetics — cover image"
+  }
+}

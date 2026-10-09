@@ -1,0 +1,36 @@
+{
+  "slug": "wondersphere",
+  "title": "Work at Wondersphere",
+  "nav_title": "Work at Wondersphere",
+  "years": "2024–Present",
+  "overview": [
+    "I’m currently at [Wondersphere](https://www.wondersphere.com/uk/), a London-based B Corp agency. My work here is split between two worlds: crafting premium visual identities for the English Sparkling Wine sector and leading multi-channel creative for philanthropic organizations.",
+    "From developing initial briefs and art direction to delivering final print and digital assets, I manage the full design process for our clients. Much of this work—including some AI-integrated experimental projects—is currently under NDA. If you’d like to see my agency credentials or discuss recent case studies, please [reach out](mailto:harleemollenkopf@gmail.com)."
+  ],
+  "services": [],
+  "role": null,
+  "agency": null,
+  "team": [],
+  "sections": [],
+  "hero": {
+    "src": "images/wondersphere/01-59bcb54e.png",
+    "crop": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "alt": "Work at Wondersphere — project image 1"
+  },
+  "rows": [],
+  "thumbnail": {
+    "src": "images/work/07-8562cfe3.png",
+    "crop": [
+      167,
+      0,
+      1586,
+      1080
+    ],
+    "alt": "Work at Wondersphere — cover image"
+  }
+}

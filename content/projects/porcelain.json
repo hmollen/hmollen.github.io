@@ -1,0 +1,140 @@
+{
+  "slug": "porcelain",
+  "title": "Porcelain",
+  "overview": [],
+  "services": [],
+  "role": null,
+  "agency": null,
+  "team": [],
+  "nav_title": "Porcelain",
+  "years": null,
+  "sections": [],
+  "hero": null,
+  "rows": [
+    {
+      "layout": "pair",
+      "images": [
+        {
+          "src": "images/porcelain/01-993c44fc.jpg",
+          "crop": [
+            0,
+            16,
+            1425,
+            1620
+          ],
+          "alt": "Porcelain — project image 1"
+        },
+        {
+          "src": "images/porcelain/02-a01d45a9.jpg",
+          "crop": [
+            0,
+            372,
+            1450,
+            1648
+          ],
+          "alt": "Porcelain — project image 2"
+        }
+      ]
+    },
+    {
+      "layout": "pair",
+      "images": [
+        {
+          "src": "images/porcelain/03-f4f5c671.jpg",
+          "crop": [
+            0,
+            16,
+            1425,
+            1620
+          ],
+          "alt": "Porcelain — project image 3"
+        },
+        {
+          "src": "images/porcelain/04-98defab7.jpg",
+          "crop": [
+            0,
+            16,
+            1425,
+            1620
+          ],
+          "alt": "Porcelain — project image 4"
+        }
+      ]
+    },
+    {
+      "layout": "pair",
+      "images": [
+        {
+          "src": "images/porcelain/05-6fb9bb10.jpg",
+          "crop": [
+            0,
+            16,
+            1425,
+            1620
+          ],
+          "alt": "Porcelain — project image 5"
+        },
+        {
+          "src": "images/porcelain/06-bfa86766.jpg",
+          "crop": [
+            0,
+            16,
+            1425,
+            1620
+          ],
+          "alt": "Porcelain — project image 6"
+        }
+      ]
+    },
+    {
+      "layout": "pair",
+      "images": [
+        {
+          "src": "images/porcelain/07-55a54691.jpg",
+          "crop": [
+            0,
+            16,
+            1425,
+            1620
+          ],
+          "alt": "Porcelain — project image 7"
+        },
+        {
+          "src": "images/porcelain/08-eb65c0a9.jpg",
+          "crop": [
+            0,
+            16,
+            1425,
+            1620
+          ],
+          "alt": "Porcelain — project image 8"
+        }
+      ]
+    },
+    {
+      "layout": "half-left",
+      "images": [
+        {
+          "src": "images/porcelain/09-2ea7818f.jpg",
+          "crop": [
+            0,
+            16,
+            1425,
+            1620
+          ],
+          "alt": "Porcelain — project image 9"
+        }
+      ]
+    }
+  ],
+  "thumbnail": {
+    "src": "images/work/29-a82c4d06.jpg",
+    "crop": [
+      13,
+      0,
+      1365,
+      950
+    ],
+    "alt": "Porcelain — cover image"
+  }
+}

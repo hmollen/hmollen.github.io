@@ -1,0 +1,273 @@
+{
+  "slug": "rca",
+  "title": "RCA Electronics",
+  "nav_title": "RCA",
+  "years": "2023",
+  "overview": [
+    "RCA is an American electronics brand with over 100 years of history. Once a household name, RCA was known for their radio tubes, the first commercially available color television, the first broadcast television cameras to be sent to the moon, and for the celebrated RCA Studio B, home to artists like Roy Orbison, Elvis, and Dolly Parton.",
+    "By cleaning up the logo, livening brand colors, and introducing a fresh type system, Partners & Spade aims to tap into the rich design language of the company’s past while still looking towards a future of innovation."
+  ],
+  "services": [
+    "Logo",
+    "Verbal & Visual Identity",
+    "Brand System Guidelines",
+    "Web Design Guidelines",
+    "Brand Book",
+    "Photography Guidelines"
+  ],
+  "role": "Graphic Designer",
+  "agency": "Partners & Spade",
+  "team": [
+    [
+      "Creative Director",
+      "Parker Argote"
+    ],
+    [
+      "Managing Director",
+      "Nicole Solano"
+    ],
+    [
+      "Project Manager",
+      "Brody Nowak"
+    ],
+    [
+      "Lead Designer",
+      "Sean Wolcott"
+    ],
+    [
+      "Graphic Designer",
+      "Harlee Mollenkopf"
+    ],
+    [
+      "Copywriter",
+      "Reed Nelson"
+    ]
+  ],
+  "sections": [],
+  "hero": {
+    "src": "images/rca/01-7db34f54.jpg",
+    "crop": [
+      0,
+      243,
+      3000,
+      1687
+    ],
+    "alt": "RCA Electronics — project image 1"
+  },
+  "rows": [
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/rca/08-2902b909.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "RCA Electronics — project image 2"
+        }
+      ]
+    },
+    {
+      "layout": "image-text",
+      "images": [
+        {
+          "src": "images/rca/16-311f31ed.jpg",
+          "crop": [
+            16,
+            0,
+            2969,
+            3375
+          ],
+          "alt": "RCA Electronics — project image 3"
+        }
+      ],
+      "text": [
+        "Created by Gene Grossman during the golden age of corporate branding, the monumental design was symbolic of the company’s vision. It so successfully captured the aura and promise of the future, it’s as strong today as it was at its creation in 1968.",
+        "With great care, Partners & Spade translated the hand designed logo into vector form, with updates to suit contemporary digital use."
+      ]
+    },
+    {
+      "layout": "pair",
+      "images": [
+        {
+          "src": "images/rca/19-09008e6f.jpg",
+          "crop": [
+            604,
+            92,
+            1827,
+            2077
+          ],
+          "alt": "RCA Electronics — project image 4"
+        },
+        {
+          "src": "images/rca/20-6f499f5c.jpg",
+          "crop": [
+            0,
+            165,
+            1510,
+            1717
+          ],
+          "alt": "RCA Electronics — project image 5"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/rca/25-a10655f6.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "RCA Electronics — project image 6"
+        }
+      ]
+    },
+    {
+      "layout": "pair",
+      "images": [
+        {
+          "src": "images/rca/26-79e2bbd1.jpg",
+          "crop": [
+            508,
+            0,
+            1979,
+            2250
+          ],
+          "alt": "RCA Electronics — project image 7"
+        },
+        {
+          "src": "images/rca/27-e8ec0689.jpg",
+          "crop": [
+            550,
+            45,
+            1900,
+            2160
+          ],
+          "alt": "RCA Electronics — project image 8"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/rca/30-ad65ddd4.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "RCA Electronics — project image 9"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/rca/31-dde675ad.jpg",
+          "crop": [
+            0,
+            157,
+            3000,
+            1687
+          ],
+          "alt": "RCA Electronics — project image 10"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/rca/32-83fe5402.jpg",
+          "crop": [
+            0,
+            90,
+            3000,
+            1687
+          ],
+          "alt": "RCA Electronics — project image 11"
+        }
+      ]
+    },
+    {
+      "layout": "half-right",
+      "images": [
+        {
+          "src": "images/rca/33-628859c5.jpg",
+          "crop": [
+            528,
+            299,
+            1900,
+            2160
+          ],
+          "alt": "RCA Electronics — project image 12"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/rca/34-66bd39ee.jpg",
+          "crop": [
+            0,
+            157,
+            3000,
+            1687
+          ],
+          "alt": "RCA Electronics — project image 13"
+        }
+      ]
+    },
+    {
+      "layout": "half-left",
+      "images": [
+        {
+          "src": "images/rca/35-c5d8a335.jpg",
+          "crop": [
+            1449,
+            0,
+            1103,
+            1254
+          ],
+          "alt": "RCA Electronics — project image 14"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/rca/36-292c411d.jpg",
+          "crop": [
+            18,
+            0,
+            2965,
+            1667
+          ],
+          "alt": "RCA Electronics — project image 15"
+        }
+      ]
+    }
+  ],
+  "thumbnail": {
+    "src": "images/work/22-bf969d85.jpg",
+    "crop": [
+      269,
+      0,
+      2478,
+      1688
+    ],
+    "alt": "RCA Electronics — cover image"
+  }
+}

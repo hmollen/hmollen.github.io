@@ -1,0 +1,284 @@
+{
+  "slug": "happybeing",
+  "title": "Happy Being",
+  "years": "2020",
+  "overview": [
+    "Happy Being is a white tea supplement drink that proclaims itself “The healthiest drink on Earth.” There’s a lot of science packed into what they do. Our job was to make it friendly, clean, and modern with branding that could stand apart from other brands in the functional drink category. We created a name and an attitude that put feelings first."
+  ],
+  "services": [
+    "Brand Positioning",
+    "Naming",
+    "Verbal & Visual Identity",
+    "Brand System Guidelines",
+    "Website Design Guidelines",
+    "Product Photography Guidelines",
+    "Packaging",
+    "Brand Book"
+  ],
+  "role": "Junior Designer",
+  "agency": "Partners & Spade",
+  "team": [
+    [
+      "Creative Directors",
+      "Andy Spade & Erik Heywood"
+    ],
+    [
+      "Managing Director",
+      "Nicole Solano"
+    ],
+    [
+      "Creative Producer",
+      "Parker Argote"
+    ],
+    [
+      "Lead Designer",
+      "Lauren Espeseth"
+    ],
+    [
+      "Junior Designer",
+      "Harlee Mollenkopf"
+    ],
+    [
+      "Copy",
+      "Greg Fox, Reed Nelson"
+    ],
+    [
+      "Social",
+      "Emily Hawtin, Lulu Graham"
+    ]
+  ],
+  "nav_title": "Happy Being",
+  "sections": [],
+  "hero": {
+    "src": "images/happybeing/01-1fb7f704.jpg",
+    "crop": [
+      0,
+      1,
+      3000,
+      1687
+    ],
+    "alt": "Happy Being — project image 1"
+  },
+  "rows": [
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/happybeing/16-bfe93f48.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Happy Being — project image 2"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/happybeing/30-fbe8a5f2.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Happy Being — project image 3"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/happybeing/31-e553c5b2.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Happy Being — project image 4"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/happybeing/32-89528a39.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Happy Being — project image 5"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/happybeing/33-352cee6d.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Happy Being — project image 6"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/happybeing/34-47395551.jpg",
+          "crop": [
+            0,
+            0,
+            3000,
+            1687
+          ],
+          "alt": "Happy Being — project image 7"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/happybeing/35-2e565905.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Happy Being — project image 8"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/happybeing/36-c36b7316.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Happy Being — project image 9"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/happybeing/37-28cb8496.jpg",
+          "crop": [
+            0,
+            0,
+            3000,
+            1687
+          ],
+          "alt": "Happy Being — project image 10"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/happybeing/38-cdbf456f.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Happy Being — project image 11"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/happybeing/39-3386c989.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Happy Being — project image 12"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/happybeing/40-a6db8ef5.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Happy Being — project image 13"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/happybeing/41-a6aea1a2.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Happy Being — project image 14"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/happybeing/42-bed0c498.jpg",
+          "crop": [
+            0,
+            0,
+            3000,
+            1687
+          ],
+          "alt": "Happy Being — project image 15"
+        }
+      ]
+    }
+  ],
+  "thumbnail": {
+    "src": "images/work/26-42353ac5.png",
+    "crop": [
+      36,
+      0,
+      2867,
+      1959
+    ],
+    "alt": "Happy Being — cover image"
+  }
+}

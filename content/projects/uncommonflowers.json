@@ -1,0 +1,124 @@
+{
+  "slug": "uncommonflowers",
+  "title": "Uncommon Flowers",
+  "years": "2022",
+  "overview": [
+    "In his 2022 collection, “Uncommon Flowers,” Andy Spade masterfully merges the ordinary with the extraordinary through whimsical sculptures. Using vintage items like clothing, textiles, toys, and construction materials, Spade crafts intricate structures mimicking the human form, enriched with delicate flowers and cacti. Reminiscent of vanitas paintings, the sculptures portray life stages and decay, showcasing neglect-induced withering. Each piece tells a unique narrative, inviting viewers to delve into deeper exploration. Rooted in Spade’s Arizona upbringing and recent West Coast return, the found object assemblages epitomize the timeless essence of the American West, blending tradition with the contemporary.",
+    "Uncommon Flowers is the first solo exhibition by Andy Spade, held at Vague Gallery, in-house to Partners & Spade."
+  ],
+  "services": [
+    "Curation",
+    "Exhibition Installation",
+    "Art Management",
+    "Photography",
+    "Print Collateral"
+  ],
+  "role": "Photographer & Graphic Designer",
+  "agency": "Partners & Spade (Vague Gallery)",
+  "team": [
+    [
+      "Artist",
+      "Andy Spade"
+    ],
+    [
+      "Managing Director",
+      "Nicole Solano"
+    ],
+    [
+      "Project Manager",
+      "Brody Nowak"
+    ],
+    [
+      "Photographer & Graphic Designer",
+      "Harlee Mollenkopf"
+    ],
+    [
+      "Assistant Photographer",
+      "Ryan Burns"
+    ]
+  ],
+  "nav_title": "Uncommon Flowers",
+  "sections": [],
+  "hero": {
+    "src": "images/uncommonflowers/01-5718d3c8.jpg",
+    "crop": [
+      0,
+      0,
+      3000,
+      1687
+    ],
+    "alt": "Uncommon Flowers — project image 1"
+  },
+  "rows": [
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/uncommonflowers/06-18f8f9bb.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Uncommon Flowers — project image 2"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/uncommonflowers/07-40eb641a.jpg",
+          "crop": [
+            0,
+            0,
+            3000,
+            1687
+          ],
+          "alt": "Uncommon Flowers — project image 3"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/uncommonflowers/08-53286592.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Uncommon Flowers — project image 4"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/uncommonflowers/09-eeb3b302.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Uncommon Flowers — project image 5"
+        }
+      ]
+    }
+  ],
+  "thumbnail": {
+    "src": "images/uncommonflowers/01-5718d3c8.jpg",
+    "crop": [
+      0,
+      0,
+      3000,
+      1687
+    ],
+    "alt": "Uncommon Flowers — cover image"
+  }
+}

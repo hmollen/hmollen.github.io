@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://harleemollenkopf.com/sitemap.xml

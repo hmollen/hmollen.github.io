@@ -1,0 +1,322 @@
+{
+  "slug": "vacancy",
+  "title": "Vacancy",
+  "years": "2023",
+  "overview": [
+    "Vacancy was the second solo exhibition of Andy Spade’s assemblage sculptures held at Vague Gallery, in-house to Partners & Spade."
+  ],
+  "sections": [
+    {
+      "label": "Artist Statement",
+      "text": [
+        "Everyone has a vacancy in their lives! In their families, love lives, hearts, and minds. Vacancy is my physical, aesthetic, and personal manifestation of that feeling, at least that’s what I think. It’s about loss and rebuilding, brick by brick, attempting something filling in the holes, yet never quite achieving. Try wack-a-moleish to create something from nowhere that comes from everywhere you’ve ever been in your life."
+      ]
+    }
+  ],
+  "services": [
+    "Exhibition Installation",
+    "Exhibition Design",
+    "Art Management",
+    "Curation",
+    "Photography",
+    "Web Design",
+    "Print Collateral"
+  ],
+  "role": "Photographer & Graphic Designer",
+  "agency": "Partners & Spade (Vague Gallery)",
+  "team": [
+    [
+      "Artist",
+      "Andy Spade"
+    ],
+    [
+      "Managing Director",
+      "Nicole Solano"
+    ],
+    [
+      "Project Manager",
+      "Brody Nowak"
+    ],
+    [
+      "Photographer & Graphic Designer",
+      "Harlee Mollenkopf"
+    ],
+    [
+      "Art Handler",
+      "Tony Salas"
+    ]
+  ],
+  "nav_title": "Vacancy",
+  "hero": {
+    "src": "images/vacancy/01-4b4f19ac.jpg",
+    "crop": [
+      0,
+      1,
+      3000,
+      1687
+    ],
+    "alt": "Vacancy — project image 1"
+  },
+  "rows": [
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/vacancy/17-ceb5eb5f.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Vacancy — project image 2"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/vacancy/32-dc206fa4.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Vacancy — project image 3"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/vacancy/35-818b3a2f.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Vacancy — project image 4"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/vacancy/36-35cabe36.jpg",
+          "crop": [
+            0,
+            25,
+            3000,
+            1743
+          ],
+          "alt": "Vacancy — project image 5"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/vacancy/37-cd1b0aa7.jpg",
+          "crop": [
+            0,
+            261,
+            3000,
+            1687
+          ],
+          "alt": "Vacancy — project image 6"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/vacancy/38-67849ea0.jpg",
+          "crop": [
+            49,
+            0,
+            2903,
+            1632
+          ],
+          "alt": "Vacancy — project image 7"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/vacancy/39-1bbfe068.jpg",
+          "crop": [
+            0,
+            156,
+            3000,
+            1687
+          ],
+          "alt": "Vacancy — project image 8"
+        }
+      ]
+    },
+    {
+      "layout": "pair",
+      "images": [
+        {
+          "src": "images/vacancy/42-cb240ae0.jpg",
+          "crop": [
+            0,
+            657,
+            2000,
+            2274
+          ],
+          "alt": "Vacancy — project image 9"
+        },
+        {
+          "src": "images/vacancy/43-da676728.jpg",
+          "crop": [
+            0,
+            185,
+            2000,
+            2274
+          ],
+          "alt": "Vacancy — project image 10"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/vacancy/44-c31622c7.jpg",
+          "crop": [
+            0,
+            54,
+            3000,
+            1687
+          ],
+          "alt": "Vacancy — project image 11"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/vacancy/45-986d1d78.jpg",
+          "crop": [
+            0,
+            383,
+            3000,
+            1687
+          ],
+          "alt": "Vacancy — project image 12"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/vacancy/46-6c79f849.jpg",
+          "crop": [
+            0,
+            93,
+            3000,
+            1805
+          ],
+          "alt": "Vacancy — project image 13"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/vacancy/47-22800a7c.jpg",
+          "crop": [
+            0,
+            98,
+            3000,
+            1805
+          ],
+          "alt": "Vacancy — project image 14"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/vacancy/48-bdb26660.jpg",
+          "crop": [
+            0,
+            793,
+            2000,
+            1203
+          ],
+          "alt": "Vacancy — project image 15"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/vacancy/49-a35b37aa.jpg",
+          "crop": [
+            0,
+            59,
+            3000,
+            1805
+          ],
+          "alt": "Vacancy — project image 16"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/vacancy/50-70007e88.jpg",
+          "crop": [
+            97,
+            0,
+            2806,
+            1688
+          ],
+          "alt": "Vacancy — project image 17"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/vacancy/51-14e0c068.jpg",
+          "crop": [
+            79,
+            0,
+            2842,
+            1710
+          ],
+          "alt": "Vacancy — project image 18"
+        }
+      ]
+    }
+  ],
+  "thumbnail": {
+    "src": "images/work/25-5a73f608.jpg",
+    "crop": [
+      0,
+      176,
+      1900,
+      1294
+    ],
+    "alt": "Vacancy — cover image"
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "slug": "bookshop",
+  "title": "Book/Shop",
+  "years": "2020–2022",
+  "overview": [
+    "Book/Shop, in-house to Partners & Spade, is a design minded, multidisciplinary brand offering objects, events and experiences related to books and reading. Founded by Erik Heywood in 2011 and run by a small team in the San Francisco Bay Area."
+  ],
+  "services": [
+    "Product Photography",
+    "Art Direction",
+    "Packaging",
+    "Email Marketing",
+    "Editorial Projects",
+    "Retail Design",
+    "Web Design",
+    "Operations"
+  ],
+  "role": "Creative Producer & Designer",
+  "agency": "Partners & Spade",
+  "team": [
+    [
+      "Founder",
+      "Erik Heywood"
+    ],
+    [
+      "Managing Director",
+      "Nicole Solano"
+    ],
+    [
+      "Creative Producer & Designer",
+      "Harlee Mollenkopf"
+    ],
+    [
+      "Photographer",
+      "Ryan Burns"
+    ],
+    [
+      "Retail Associates",
+      "Kimberly Corona, Angelika Ingham"
+    ]
+  ],
+  "nav_title": "Book/Shop",
+  "sections": [],
+  "hero": {
+    "src": "images/bookshop/01-7a5e71d9.jpg",
+    "crop": [
+      0,
+      1,
+      3000,
+      1687
+    ],
+    "alt": "Book/Shop — project image 1"
+  },
+  "rows": [
+    {
+      "layout": "pair",
+      "images": [
+        {
+          "src": "images/bookshop/22-6272b2c7.jpg",
+          "crop": [
+            0,
+            5,
+            1298,
+            1476
+          ],
+          "alt": "Book/Shop — project image 2"
+        },
+        {
+          "src": "images/bookshop/23-58b39ef5.jpg",
+          "crop": [
+            0,
+            96,
+            2895,
+            3291
+          ],
+          "alt": "Book/Shop — project image 3"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/bookshop/36-ae75fd33.jpg",
+          "crop": [
+            231,
+            163,
+            2537,
+            1426
+          ],
+          "alt": "Book/Shop — project image 4"
+        }
+      ]
+    },
+    {
+      "layout": "pair",
+      "images": [
+        {
+          "src": "images/bookshop/37-55bade30.jpg",
+          "crop": [
+            0,
+            136,
+            2400,
+            2728
+          ],
+          "alt": "Book/Shop — project image 5"
+        },
+        {
+          "src": "images/bookshop/38-81e0466a.jpg",
+          "crop": [
+            0,
+            136,
+            2400,
+            2728
+          ],
+          "alt": "Book/Shop — project image 6"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/bookshop/39-27c9c28d.jpg",
+          "crop": [
+            0,
+            41,
+            3000,
+            1687
+          ],
+          "alt": "Book/Shop — project image 7"
+        }
+      ]
+    },
+    {
+      "layout": "pair",
+      "images": [
+        {
+          "src": "images/bookshop/46-2fe25cf2.jpg",
+          "crop": [
+            0,
+            76,
+            1298,
+            1476
+          ],
+          "alt": "Book/Shop — project image 8"
+        },
+        {
+          "src": "images/bookshop/47-1dde982f.jpg",
+          "crop": [
+            0,
+            75,
+            1298,
+            1476
+          ],
+          "alt": "Book/Shop — project image 9"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/bookshop/48-89f58970.jpg",
+          "crop": [
+            0,
+            22,
+            2048,
+            1151
+          ],
+          "alt": "Book/Shop — project image 10"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/bookshop/49-1b1c00e9.jpg",
+          "crop": [
+            0,
+            0,
+            3000,
+            1687
+          ],
+          "alt": "Book/Shop — project image 11"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/bookshop/50-e1534c8a.jpg",
+          "crop": [
+            0,
+            0,
+            3000,
+            2399
+          ],
+          "alt": "Book/Shop — project image 12"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/bookshop/51-2c7ee413.jpg",
+          "crop": [
+            0,
+            277,
+            3000,
+            1687
+          ],
+          "alt": "Book/Shop — project image 13"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/bookshop/52-178b6b94.jpg",
+          "crop": [
+            231,
+            131,
+            2537,
+            1426
+          ],
+          "alt": "Book/Shop — project image 14"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/bookshop/53-229a5ae6.jpg",
+          "crop": [
+            0,
+            476,
+            3000,
+            2832
+          ],
+          "alt": "Book/Shop — project image 15"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/bookshop/54-09cd7ebc.jpg",
+          "crop": [
+            0,
+            0,
+            3000,
+            1687
+          ],
+          "alt": "Book/Shop — project image 16"
+        }
+      ]
+    },
+    {
+      "layout": "pair",
+      "images": [
+        {
+          "src": "images/bookshop/55-892e7759.jpg",
+          "crop": [
+            788,
+            0,
+            1493,
+            1688
+          ],
+          "alt": "Book/Shop — project image 17"
+        },
+        {
+          "src": "images/bookshop/56-f9758e94.jpg",
+          "crop": [
+            0,
+            75,
+            1294,
+            1463
+          ],
+          "alt": "Book/Shop — project image 18"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/bookshop/57-60c33c69.jpg",
+          "crop": [
+            0,
+            272,
+            2131,
+            1680
+          ],
+          "alt": "Book/Shop — project image 19"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/bookshop/58-eaac6282.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Book/Shop — project image 20"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/bookshop/59-a5bbff19.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Book/Shop — project image 21"
+        }
+      ]
+    }
+  ],
+  "thumbnail": {
+    "src": "images/work/09-f2bd4fe1.jpg",
+    "crop": [
+      0,
+      66,
+      1632,
+      1126
+    ],
+    "alt": "Book/Shop — cover image"
+  }
+}

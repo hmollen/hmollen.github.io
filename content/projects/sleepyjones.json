@@ -1,0 +1,123 @@
+{
+  "slug": "sleepyjones",
+  "title": "Sleepy Jones",
+  "years": "2022",
+  "overview": [
+    "Sleepy Jones, established in 2013 by Andy Spade, is a clothing brand featuring a collection of supremely comfortable sleepwear, loungewear, underwear, and not-quite-ready-to-wear for men and women inspired by the lifestyles of artists."
+  ],
+  "services": [
+    "Web Design",
+    "Email Design",
+    "Social Ads",
+    "E-Comm Photography",
+    "Editorial Photography"
+  ],
+  "role": "Creative Producer",
+  "agency": "Partners & Spade",
+  "team": [
+    [
+      "Founder",
+      "Andy Spade"
+    ],
+    [
+      "Managing Director",
+      "Nicole Solano"
+    ],
+    [
+      "Project Manager",
+      "Brody Nowak"
+    ],
+    [
+      "Creative Producer",
+      "Harlee Mollenkopf"
+    ],
+    [
+      "Creative Assistant",
+      "Ryan Burns"
+    ]
+  ],
+  "nav_title": "Sleepy Jones",
+  "sections": [],
+  "hero": {
+    "src": "images/sleepyjones/01-86941567.jpg",
+    "crop": [
+      0,
+      0,
+      3000,
+      1687
+    ],
+    "alt": "Sleepy Jones — project image 1"
+  },
+  "rows": [
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/sleepyjones/06-8259c8aa.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Sleepy Jones — project image 2"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/sleepyjones/10-7955161f.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Sleepy Jones — project image 3"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/sleepyjones/11-e2238f68.jpg",
+          "crop": [
+            0,
+            0,
+            3000,
+            1687
+          ],
+          "alt": "Sleepy Jones — project image 4"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/sleepyjones/12-a44a9c68.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Sleepy Jones — project image 5"
+        }
+      ]
+    }
+  ],
+  "thumbnail": {
+    "src": "images/work/27-46cfe658.jpg",
+    "crop": [
+      44,
+      0,
+      2312,
+      1600
+    ],
+    "alt": "Sleepy Jones — cover image"
+  }
+}

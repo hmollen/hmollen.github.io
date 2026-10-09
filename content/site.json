@@ -1,0 +1,28 @@
+{
+  "name": "Harlee Mollenkopf",
+  "base_url": "https://harleemollenkopf.com",
+  "description": "Brand designer and creative with experience building cohesive visual systems for luxury, healthcare and mission-driven sectors.",
+  "email": "harleemollenkopf@gmail.com",
+  "links": [
+    ["LinkedIn", "https://www.linkedin.com/in/harlee-mollenkopf/"],
+    ["Behance", "https://www.behance.net/harleemollenk2"],
+    ["Email", "mailto:harleemollenkopf@gmail.com"]
+  ],
+  "adobe_fonts_kit_id": null,
+  "google_analytics_id": null,
+  "_notes": {
+    "adobe_fonts_kit_id": "Create a web project at fonts.adobe.com with Neue Haas Grotesk Text (55 Roman), add harleemollenkopf.com as a domain, and paste the project ID here (e.g. \"abc1def\"). Until then pages fall back to Helvetica Neue.",
+    "google_analytics_id": "Your old ID was G-V16J1CHKCM. Left off because UK/EU visitors need a cookie-consent banner before analytics cookies are set."
+  },
+  "info": {
+    "bio": ["Hello! I am a Brand Designer and Creative with 6 years of experience building cohesive visual systems for luxury, healthcare, and mission-driven sectors. Rooted in a 4-year foundation in fine arts, I bring a sophisticated eye for spatial composition and art direction to every project. I am a tech-forward creative, deeply curious about how AI can ethically enhance the design process."],
+    "capabilities": ["Brand Systems & Visual Identity", "Art Direction", "Digital & Web Design", "Content Production", "Strategic Communication"],
+    "past_work": [
+      ["Senior Graphic Designer, Wondersphere", "2024–Present"],
+      ["Freelance Graphic Designer", "2023"],
+      ["Graphic Designer, Partners & Spade", "2020–2023"],
+      ["Creative Producer & Manager, Book/Shop", "2020–2022"]
+    ],
+    "cv_note": "Please [be in touch](mailto:harleemollenkopf@gmail.com) for full CV."
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "slug": "schick",
+  "title": "Schick",
+  "years": "2020–2022",
+  "overview": [
+    "Schick is a classic American razor brand with 100 years of history, but no unique voice. Partners & Spade completed a total brand re-haul including: logo, voice/visual identity, packaging, web, and a new campaign. This new identity and campaign repositions Schick away from the cliches of the category to celebrate individuality."
+  ],
+  "services": [
+    "Brand Book",
+    "Packaging",
+    "Brand Identity",
+    "Visual Identity",
+    "Brand Personality",
+    "Logo Mark",
+    "Campaign"
+  ],
+  "role": "Junior Designer",
+  "agency": "Partners & Spade",
+  "team": [
+    [
+      "Creative Directors",
+      "Andy Spade & Erik Heywood"
+    ],
+    [
+      "Managing Director",
+      "Nicole Solano"
+    ],
+    [
+      "Creative Producer",
+      "Parker Argote"
+    ],
+    [
+      "Project Manager",
+      "Brody Nowak"
+    ],
+    [
+      "Lead Designer",
+      "Sean Wolcott"
+    ],
+    [
+      "Junior Designer",
+      "Harlee Mollenkopf"
+    ],
+    [
+      "Editor",
+      "Teva Cheema"
+    ]
+  ],
+  "nav_title": "Schick",
+  "sections": [],
+  "hero": {
+    "src": "images/schick/01-31341bec.jpg",
+    "crop": [
+      0,
+      1,
+      3000,
+      1687
+    ],
+    "alt": "Schick — project image 1"
+  },
+  "rows": [
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/schick/14-a136ed5e.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Schick — project image 2"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/schick/26-fd06425c.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Schick — project image 3"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/schick/27-100221df.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Schick — project image 4"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/schick/28-0555d5d8.jpg",
+          "crop": [
+            0,
+            0,
+            3000,
+            1687
+          ],
+          "alt": "Schick — project image 5"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/schick/29-962f0adc.jpg",
+          "crop": [
+            0,
+            0,
+            3000,
+            1687
+          ],
+          "alt": "Schick — project image 6"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/schick/30-d239cd3d.jpg",
+          "crop": [
+            0,
+            0,
+            3000,
+            1687
+          ],
+          "alt": "Schick — project image 7"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/schick/31-f4f5834c.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Schick — project image 8"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/schick/32-018b931f.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Schick — project image 9"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/schick/33-ad0baa01.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Schick — project image 10"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/schick/34-ff4deeda.jpg",
+          "crop": [
+            0,
+            1,
+            3000,
+            1687
+          ],
+          "alt": "Schick — project image 11"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/schick/35-308514c2.jpg",
+          "crop": [
+            0,
+            0,
+            3000,
+            1687
+          ],
+          "alt": "Schick — project image 12"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "images": [
+        {
+          "src": "images/schick/36-557cfde3.jpg",
+          "crop": [
+            0,
+            0,
+            3000,
+            1687
+          ],
+          "alt": "Schick — project image 13"
+        }
+      ]
+    }
+  ],
+  "thumbnail": {
+    "src": "images/work/08-fbad70dc.jpg",
+    "crop": [
+      535,
+      153,
+      1894,
+      1294
+    ],
+    "alt": "Schick — cover image"
+  }
+}

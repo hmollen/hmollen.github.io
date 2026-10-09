@@ -1,0 +1,75 @@
+{
+  "slug": "photograms",
+  "title": "Photograms",
+  "overview": [],
+  "services": [],
+  "role": null,
+  "agency": null,
+  "team": [],
+  "nav_title": "Photograms",
+  "years": null,
+  "sections": [],
+  "hero": null,
+  "rows": [
+    {
+      "layout": "pair",
+      "images": [
+        {
+          "src": "images/photograms/01-1880a568.jpg",
+          "crop": [
+            0,
+            78,
+            1730,
+            1967
+          ],
+          "alt": "Photograms — project image 1"
+        },
+        {
+          "src": "images/photograms/02-46f7920b.jpg",
+          "crop": [
+            0,
+            89,
+            1804,
+            2051
+          ],
+          "alt": "Photograms — project image 2"
+        }
+      ]
+    },
+    {
+      "layout": "pair",
+      "images": [
+        {
+          "src": "images/photograms/05-863c644e.jpg",
+          "crop": [
+            0,
+            99,
+            1887,
+            2145
+          ],
+          "alt": "Photograms — project image 3"
+        },
+        {
+          "src": "images/photograms/06-55bd77c9.jpg",
+          "crop": [
+            0,
+            139,
+            1920,
+            2183
+          ],
+          "alt": "Photograms — project image 4"
+        }
+      ]
+    }
+  ],
+  "thumbnail": {
+    "src": "images/work/28-cc9b7fd5.jpg",
+    "crop": [
+      32,
+      0,
+      2042,
+      1391
+    ],
+    "alt": "Photograms — cover image"
+  }
+}
