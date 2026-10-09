@@ -33,7 +33,7 @@ From this folder: `cd docs && python3 -m http.server 8000`, then open http://loc
 
 ## Fonts
 
-The design uses **Neue Haas Grotesk Text Pro 55 Roman**. Set up an Adobe Fonts web project (fonts.adobe.com → Web Projects), add `harleemollenkopf.com` and `localhost` as domains, then put the project ID in `content/site.json` → `adobe_fonts_kit_id` and rebuild. Until then the site uses Helvetica Neue.
+The design uses **Neue Haas Grotesk Text Pro 55 Roman** for text and **Neue Haas Grotesk Display Pro 65 Medium** for project titles. Set up an Adobe Fonts web project (fonts.adobe.com → Web Projects) containing both, add `harleemollenkopf.com` and `localhost` as domains, then put the project ID in `content/site.json` → `adobe_fonts_kit_id` and rebuild. Until then the site uses Helvetica Neue.
 
 ## Publishing on GitHub Pages
 

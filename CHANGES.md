@@ -20,7 +20,7 @@
 - Images: web-optimised WebP (≈18 MB total vs ≈600 MB originals), correct size served per screen, lazy-loaded below the fold.
 - Accessibility: skip link, keyboard focus outlines, headings, image alt text (generic for now — worth improving).
 - Phone body text is 13px (was 11px) for readability.
-- Clearer hierarchy: project titles are larger (38px desktop, 28px phone), labels and dates are grey, paragraphs have more line spacing, the empty band above the divider is halved and the Work grid rows sit closer together.
+- Clearer hierarchy: project titles are larger (38px desktop, 28px phone) and set in Neue Haas Grotesk Display Medium, labels and dates are grey, paragraphs have more line spacing, the empty band above the divider is halved and the Work grid rows sit closer together.
 - Old /work/ address redirects to the home page, so existing links still work.
 
 ## Not done yet / decisions for you

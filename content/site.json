@@ -11,7 +11,7 @@
   "adobe_fonts_kit_id": null,
   "google_analytics_id": null,
   "_notes": {
-    "adobe_fonts_kit_id": "Create a web project at fonts.adobe.com with Neue Haas Grotesk Text (55 Roman), add harleemollenkopf.com as a domain, and paste the project ID here (e.g. \"abc1def\"). Until then pages fall back to Helvetica Neue.",
+    "adobe_fonts_kit_id": "Create a web project at fonts.adobe.com with Neue Haas Grotesk Text (55 Roman) and Neue Haas Grotesk Display (65 Medium), add harleemollenkopf.com as a domain, and paste the project ID here (e.g. \"abc1def\"). Until then pages fall back to Helvetica Neue.",
     "google_analytics_id": "Your old ID was G-V16J1CHKCM. Left off because UK/EU visitors need a cookie-consent banner before analytics cookies are set."
   },
   "info": {
