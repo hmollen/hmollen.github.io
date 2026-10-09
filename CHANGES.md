@@ -7,7 +7,7 @@
 - **Nav**: "Info" is linked on every page (RCA's wasn't).
 - **Typos**: "Artist Statement", "its creation", double space in RCA, "Partners & Spade" (mobile had "Partner's").
 - **Vacancy statement**: uses the mobile wording ("Vacancy is *my* physical…"). The rest of Andy's text is unchanged.
-- **Sleepy Jones role**: Creative Producer everywhere (mobile said Junior Designer). Please confirm.
+- **Sleepy Jones role**: Creative Producer everywhere (mobile said Junior Designer). Confirmed by Harlee.
 - **Uncommon Flowers**: added to the Work grid (it was live but unlinked).
 - **Template page**: not carried over.
 - **The 5 oversized images** from the Figma file are included normally.
@@ -26,5 +26,4 @@
 - Adobe Fonts kit ID (see README).
 - Google Analytics is off (`content/site.json`).
 - Image alt text is generic ("Schick — project image 3"); descriptive text would help accessibility and search.
-- Credits worth double-checking: Parker Argote's titles vary by project (Creative Producer / Art Director / Creative Director).
 - The Info page's hidden "Education" section from Readymag wasn't carried over.
