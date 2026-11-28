@@ -8,7 +8,7 @@
     ["Behance", "https://www.behance.net/harleemollenk2"],
     ["Email", "mailto:harleemollenkopf@gmail.com"]
   ],
-  "adobe_fonts_kit_id": null,
+  "adobe_fonts_kit_id": "ujv7nlq",
   "google_analytics_id": null,
   "_notes": {
     "adobe_fonts_kit_id": "Create a web project at fonts.adobe.com with Neue Haas Grotesk Text (55 Roman) and Neue Haas Grotesk Display (65 Medium), add harleemollenkopf.com as a domain, and paste the project ID here (e.g. \"abc1def\"). Until then pages fall back to Helvetica Neue.",
